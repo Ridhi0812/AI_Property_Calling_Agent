@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pandas
+openpyxl
+python-jose[cryptography]
+bcrypt
+python-dotenv
+pydantic
+requests
+websockets
